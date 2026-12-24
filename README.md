@@ -95,3 +95,8 @@ cascade.xml           OpenCV's frontal-face cascade (Lienhart), with its licence
 pareidolia/run.py     feature drawing, rotation sweep, the face hunt
 pareidolia/live.py    the webcam loop: portable path, FPS, a pareidolia switch
 ```
+
+
+## Licence
+
+[MIT](LICENSE) for my code. `cascade.xml` is OpenCV's, by Rainer Lienhart, and keeps the licence written at the top of it.
